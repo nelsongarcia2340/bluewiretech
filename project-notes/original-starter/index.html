@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluewire Tech | Function, with flair.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Syne:wght@800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./index.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top custom-nav">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#">BLUEWIRE<span class="text-gold">.</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-bold">
+                    <li class="nav-item"><a class="nav-link text-white" href="#home">SHOP</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#products">ESSENTIALS</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#why-bluewire">WHY US</a></li>
+                </ul>
+                <!-- Cart Button with Fixed Smaller Badge -->
+                <a href="#" class="btn btn-gold rounded-0 px-4 position-relative fw-bold glow-btn">
+                    CART
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger border border-2 border-white cart-badge">
+                        3
+                    </span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section d-flex align-items-center">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row align-items-center min-vh-100 g-4">
+                <div class="col-lg-7">
+                    <h1 class="hero-title mb-0">
+                        FUNCTION,<br>
+                        <span class="outline-text">WITH</span> <span class="text-gold">FLAIR.</span>
+                    </h1>
+                    <p class="hero-subtitle mt-4 mb-5">Everyday tech accessories that perform perfectly and look like an extension of your personal style.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#products" class="btn btn-gold btn-lg rounded-0 px-5 py-3 fw-bold glow-btn">SHOP THE DROP</a>
+                        <a href="#why-bluewire" class="btn btn-outline-light btn-lg rounded-0 px-5 py-3 fw-bold glow-btn-outline">WHY US?</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 position-relative text-center">
+                    <img src="https://images.unsplash.com/photo-1601593346740-925612772716?q=80&w=800" class="hero-img img-fluid border border-4 border-gold" alt="Bluewire Case">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Carousel Section -->
+    <div id="productCarousel" class="carousel slide container my-5 border border-4 border-dark" data-bs-ride="carousel">
+        <div class="carousel-inner rounded-0">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1601593346740-925612772716?q=80&w=1600" class="d-block w-100 carousel-img" alt="Phone cases">
+                <div class="carousel-caption custom-caption text-start">
+                    <h3 class="fw-bold">PHONE CASES</h3>
+                    <p class="fw-bold mb-0">DROP-PROOF. STYLE-PROOF.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?q=80&w=1600" class="d-block w-100 carousel-img" alt="Headphones">
+                <div class="carousel-caption custom-caption text-start">
+                    <h3 class="fw-bold">HEADPHONES</h3>
+                    <p class="fw-bold mb-0">IMMERSIVE SOUND. BOLD LOOK.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?q=80&w=1600" class="d-block w-100 carousel-img" alt="Chargers">
+                <div class="carousel-caption custom-caption text-start">
+                    <h3 class="fw-bold">FAST CHARGERS</h3>
+                    <p class="fw-bold mb-0">POWER UP. STAND OUT.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark p-4" style="border-radius: 0;"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark p-4" style="border-radius: 0;"></span>
+        </button>
+    </div>
+
+    <!-- Products Section -->
+    <section id="products" class="container my-5 py-5">
+        <h2 class="section-title text-center mb-5">CORE ESSENTIALS</h2>
+        <div class="row g-4">
+            <!-- Product 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card custom-card h-100 border-2 rounded-0 bg-transparent tilt-card">
+                    <div class="overflow-hidden border-bottom border-2 border-dark">
+                        <img src="https://images.unsplash.com/photo-1541877944-ac82a091518a?q=80&w=600" class="card-img-top product-img rounded-0" alt="Laptop Cover">
+                    </div>
+                    <div class="card-body text-white">
+                        <h5 class="card-title fw-bold">LAPTOP COVERS</h5>
+                        <p class="card-text small fw-bold" style="color: #e0e0e0;">Sleek protection for your most expensive device.</p>
+                        <p class="fw-bold text-gold fs-4 mb-3">$35.00</p>
+                        <a href="#" class="btn btn-gold rounded-0 w-100 fw-bold glow-btn" onclick="alert('Item added to cart!')">ADD TO CART</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card custom-card h-100 border-2 rounded-0 bg-transparent tilt-card">
+                    <div class="overflow-hidden border-bottom border-2 border-dark">
+                        <img src="https://images.unsplash.com/photo-1585338447937-7082f8fc763d?q=80&w=600" class="card-img-top product-img rounded-0" alt="Screen Protectors">
+                    </div>
+                    <div class="card-body text-white">
+                        <h5 class="card-title fw-bold">SCREEN PROTECTORS</h5>
+                        <p class="card-text small fw-bold" style="color: #e0e0e0;">Crystal clear and scratch resistant.</p>
+                        <p class="fw-bold text-gold fs-4 mb-3">$15.00</p>
+                        <a href="#" class="btn btn-gold rounded-0 w-100 fw-bold glow-btn" onclick="alert('Item added to cart!')">ADD TO CART</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card custom-card h-100 border-2 rounded-0 bg-transparent tilt-card">
+                    <div class="overflow-hidden border-bottom border-2 border-dark">
+                        <img src="https://images.unsplash.com/photo-1589492477829-5e65395b66cc?q=80&w=600" class="card-img-top product-img rounded-0" alt="Chargers">
+                    </div>
+                    <div class="card-body text-white">
+                        <h5 class="card-title fw-bold">WIRELESS CHARGERS</h5>
+                        <p class="card-text small fw-bold" style="color: #e0e0e0;">Fast charging pads that look great on your desk.</p>
+                        <p class="fw-bold text-gold fs-4 mb-3">$45.00</p>
+                        <a href="#" class="btn btn-gold rounded-0 w-100 fw-bold glow-btn" onclick="alert('Item added to cart!')">ADD TO CART</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card custom-card h-100 border-2 rounded-0 bg-transparent tilt-card">
+                    <div class="overflow-hidden border-bottom border-2 border-dark">
+                        <img src="https://images.unsplash.com/photo-1610438235354-a6ae5528385c?q=80&w=600" class="card-img-top product-img rounded-0" alt="Headphones">
+                    </div>
+                    <div class="card-body text-white">
+                        <h5 class="card-title fw-bold">HEADPHONES</h5>
+                        <p class="card-text small fw-bold" style="color: #e0e0e0;">Immersive sound with a bold aesthetic.</p>
+                        <p class="fw-bold text-gold fs-4 mb-3">$120.00</p>
+                        <a href="#" class="btn btn-gold rounded-0 w-100 fw-bold glow-btn" onclick="alert('Item added to cart!')">ADD TO CART</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Bluewire Section -->
+    <section id="why-bluewire" class="py-5 bg-red">
+        <div class="container py-5">
+            <h2 class="section-title text-center text-white mb-5">WHY BLUEWIRE?</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-9">
+                    <div class="accordion accordion-flush custom-accordion" id="accordionFlushExample">
+                        <div class="accordion-item border-2 border-dark mb-3 rounded-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-white rounded-0 fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne">
+                                    01. REAL PROTECTION
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body fw-bold bg-white text-dark border-top border-2 border-dark">
+                                    We know you drop your phone. That's why our cases are drop-tested and screen protectors are scratch-resistant. You get the bold aesthetic you want, without sacrificing the durability you need.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-2 border-dark mb-3 rounded-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-white rounded-0 fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo">
+                                    02. STYLE THAT TRAVELS
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body fw-bold bg-white text-dark border-top border-2 border-dark">
+                                    Your phone and headphones are with you everywhere. We believe they shouldn't look like generic gear. Our accessories are designed to feel like an extension of your outfit.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-2 border-dark rounded-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold text-dark bg-white rounded-0 fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree">
+                                    03. POWER WITHOUT THE WAIT
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body fw-bold bg-white text-dark border-top border-2 border-dark">
+                                    We build really fast chargers that look great on your desk. Because function matters, but it should always come with flair. 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Competitors Section -->
+    <section id="competitors" class="py-5 bg-dark-green text-white border-top border-4 border-gold">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5">HOW WE STACK UP</h2>
+            
+            <div class="row justify-content-center align-items-center mt-5">
+                
+                <!-- Competitor 1 -->
+                <div class="col-md-4 mb-4 competitor-col">
+                    <div class="card h-100 border border-secondary rounded-0 bg-black text-white p-4 competitor-card">
+                        <h4 class="fw-bold text-secondary">CASETIFY</h4>
+                        <p class="small fw-bold">Great style, but can be very expensive and sometimes lacks heavy-duty protection.</p>
+                    </div>
+                </div>
+
+                <!-- Bluewire Tech (Winner) -->
+                <div class="col-md-4 mb-4 winner-col">
+                    <div class="card h-100 border-2 border-gold rounded-0 bg-gold text-dark p-4 shadow-lg winner-card">
+                        <div class="winner-badge">
+                            <i class="bi bi-trophy-fill me-1"></i> TOP CHOICE
+                        </div>
+                        <h4 class="fw-bold mt-2">BLUEWIRE TECH</h4>
+                        <p class="small fw-bold">The perfect balance. Real drop protection, fast charging, and expressive styles that don't break the bank.</p>
+                    </div>
+                </div>
+
+                <!-- Competitor 2 -->
+                <div class="col-md-4 mb-4 competitor-col">
+                    <div class="card h-100 border border-secondary rounded-0 bg-black text-white p-4 competitor-card">
+                        <h4 class="fw-bold text-secondary">OTTERBOX</h4>
+                        <p class="small fw-bold">Incredible protection, but the designs often feel bulky and generic.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer pt-5 pb-3 bg-black text-white border-top border-secondary">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-0">BLUEWIRE<span class="text-gold">.</span></h2>
+                    <p class="text-secondary mt-2 fw-bold">FUNCTION, WITH FLAIR.</p>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <h5 class="fw-bold mb-3">GET 15% OFF YOUR FIRST ORDER</h5>
+                    <form class="d-flex gap-2 justify-content-lg-end">
+                        <input type="email" class="form-control rounded-0 border-0" placeholder="EMAIL ADDRESS" style="max-width: 300px;">
+                        <button class="btn btn-gold rounded-0 px-4 fw-bold glow-btn">JOIN</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-start text-secondary small mb-0 fw-bold">&copy; 2026 BLUEWIRE TECH. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- 3D Tilt JavaScript for Cards -->
+    <script>
+        const cards = document.querySelectorAll('.tilt-card');
+
+        cards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = ((y - centerY) / centerY) * -10; 
+                const rotateY = ((x - centerX) / centerX) * 10;
+
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateX(0) rotateY(0) scale(1)`;
+            });
+        });
+    </script>
+</body>
+</html>

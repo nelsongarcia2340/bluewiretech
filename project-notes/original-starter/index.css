@@ -1,0 +1,264 @@
+/* CHRISTMAS VIBE COLOR PALETTE */
+:root {
+    --bg-color: #0B1A12; /* Deep Midnight Green */
+    --gold: #FFD700; /* Glowing Gold */
+    --red: #D32F2F; /* Candy Apple Red */
+    --text-light: #FFFFFF;
+    --card-gradient: linear-gradient(135deg, #09120C, #0F2E1E); /* Dark Green Gradient */
+}
+
+/* Global Styles */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-light);
+    font-family: 'Space Grotesk', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .navbar-brand, .btn {
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Colors */
+.text-gold { color: var(--gold); text-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+.border-gold { border-color: var(--gold) !important; }
+.bg-gold { background-color: var(--gold) !important; color: #000 !important; }
+.bg-red { background-color: var(--red) !important; }
+.bg-dark-green { background-color: #07130C !important; }
+
+/* --- CART BADGE FIX --- */
+.cart-badge {
+    font-size: 0.75rem; /* Made much smaller */
+    padding: 0.35em 0.5em; /* Tightened the padding */
+    color: white;
+    background-color: var(--red) !important; /* Christmas Red */
+    box-shadow: 0 0 5px rgba(211, 47, 47, 0.8); 
+}
+
+/* --- NAVBAR --- */
+.custom-nav {
+    background-color: var(--bg-color);
+    border-bottom: 2px solid #333;
+}
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+.nav-link {
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    position: relative;
+    background-color: var(--bg-color);
+    overflow: hidden;
+    padding-top: 100px; 
+    padding-bottom: 50px;
+}
+.hero-title {
+    font-size: clamp(3rem, 8vw, 7rem);
+    font-weight: 800;
+    line-height: 0.9;
+    letter-spacing: -3px;
+    z-index: 2; 
+    position: relative;
+}
+.outline-text {
+    color: transparent;
+    -webkit-text-stroke: 2px var(--text-light);
+}
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 700;
+    max-width: 500px;
+    color: #aaa;
+}
+
+/* Floating 3D Image Animation */
+.hero-img {
+    border-color: var(--gold) !important;
+    box-shadow: 15px 15px 0px var(--red) !important; /* Red shadow for Christmas */
+    width: 100%;
+    max-width: 450px; 
+    display: block;
+    margin: 0 auto; 
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* --- GLOWING 3D BUTTONS --- */
+.btn-gold {
+    background-color: var(--gold);
+    color: black;
+    border: 2px solid var(--gold);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+.btn-gold::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.8), transparent);
+    transition: all 0.5s;
+    z-index: -1;
+}
+.btn-gold:hover::before {
+    left: 100%;
+}
+.btn-gold:hover {
+    background-color: transparent;
+    color: var(--gold);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+    transform: translateY(-3px);
+}
+.btn-outline-light:hover {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+/* --- SECTION TITLES --- */
+.section-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+/* --- CAROUSEL --- */
+.carousel-img {
+    height: 500px;
+    object-fit: cover;
+    filter: grayscale(30%) contrast(120%);
+}
+.custom-caption {
+    background: rgba(11, 26, 18, 0.9); /* Deep green background */
+    padding: 20px 30px;
+    border-left: 6px solid var(--gold);
+    left: 10%;
+    bottom: 10%;
+    width: auto;
+    right: auto;
+}
+.custom-caption h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0;
+    color: var(--gold);
+}
+
+/* --- 3D TILT PRODUCT CARDS --- */
+.tilt-card {
+    transition: transform 0.1s ease; 
+    transform-style: preserve-3d;
+}
+.custom-card {
+    background: var(--card-gradient) !important;
+    border: 2px solid transparent;
+    border-image: linear-gradient(to bottom right, var(--red), var(--gold)) 1; /* Christmas Border */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.product-img {
+    height: 280px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.tilt-card:hover .product-img {
+    transform: translateZ(40px) scale(1.1);
+}
+.card-body {
+    transform: translateZ(20px); 
+}
+.card-title {
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* --- WHY BLUEWIRE (RED BACKGROUND) --- */
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #000;
+    color: var(--gold);
+    box-shadow: none;
+}
+.custom-accordion .accordion-button:focus {
+    box-shadow: none;
+    border-color: #000;
+}
+
+/* --- INTERACTIVE COMPETITORS SECTION --- */
+.competitor-card {
+    opacity: 0.6;
+    filter: grayscale(100%);
+    transition: all 0.4s ease;
+    transform: scale(0.95);
+}
+.competitor-card:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1) translateY(-10px);
+    border-color: var(--text-light) !important;
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+}
+
+/* The Winner (Bluewire) is always scaled up, colored, and elevated */
+.winner-card {
+    transform: scale(1.1) translateY(-15px); 
+    z-index: 10;
+    transition: all 0.4s ease;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(255, 215, 0, 0.3) !important;
+}
+.winner-card:hover {
+    transform: scale(1.15) translateY(-20px);
+    box-shadow: 0 30px 60px rgba(255, 215, 0, 0.5) !important;
+}
+
+/* Winner Trophy Badge */
+.winner-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #0A0A0A;
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    padding: 5px 15px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* --- FOOTER --- */
+.footer {
+    font-family: 'Space Grotesk', sans-serif;
+}
+.footer h2 {
+    font-size: 2.5rem;
+}
+
+/* Ensure mobile responsiveness for the winner card scale */
+@media (max-width: 768px) {
+    .winner-card {
+        transform: scale(1) translateY(0);
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .winner-card:hover {
+        transform: scale(1.02) translateY(-5px);
+    }
+}

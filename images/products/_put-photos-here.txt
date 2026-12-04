@@ -1,0 +1,1 @@
+Put the product photos in this folder. File names are listed in ../README.md (for example haze-minimal-case.jpg).

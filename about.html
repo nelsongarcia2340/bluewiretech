@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About us | Bluewire Tech</title>
+  <meta name="description" content="Bluewire makes everyday tech accessories that work hard and look like you. Our mission, what we stand for, and how we compare.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%230A0C1F%27/%3E%3Ctext x=%2710%27 y=%2746%27 font-family=%27Arial%27 font-weight=%27900%27 font-size=%2740%27 fill=%27white%27%3Eb%3C/text%3E%3Ccircle cx=%2750%27 cy=%2745%27 r=%276%27 fill=%27%235EE1FF%27/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Site styles -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Skip link -->
+  <a class="visually-hidden-focusable skip-link" href="#top">Skip to content</a>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Promo bar -->
+  <div class="promo-bar">New here? 15% off your first order with code FLAIR15</div>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark" aria-label="Main">
+    <div class="container">
+      <!-- Logo -->
+      <a class="logo" href="index.html">bluewire<span>.</span></a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-last">
+        <!-- Cart button -->
+        <button type="button" class="cart-link" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel">
+          Cart<span class="cart-count" aria-label="items in cart">0</span>
+        </button>
+        <!-- Menu button (mobile) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open the menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <!-- Menu links -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" data-section="shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" data-section="flair">Find your flair</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+<main id="top">
+
+    <!-- Hero (MacBook scroll) -->
+    <header class="mac-hero pattern-zebra">
+      <!-- Hero title and text -->
+      <div class="container mac-copy">
+        <h1 class="hero-title"><span>Everyday tech,</span><span>worn with style.</span></h1>
+        <p class="hero-copy">Bluewire makes phone cases, headphone gear, laptop covers, screen protectors and chargers for people who want their tech to work hard and look like them.</p>
+      </div>
+      <!-- MacBook (scroll track) -->
+      <div class="mac-track" id="macTrack">
+        <!-- Stage: centers the MacBook, sticks while scrolling -->
+        <div class="mac-stage">
+          <!-- MacBook -->
+          <div class="laptop" aria-hidden="true">
+            <!-- Keyboard -->
+            <div class="base">
+              <div class="vent"></div>
+              <div class="deck">
+                <span class="speaker"></span>
+                <div class="keypad">
+                  <!-- Function keys -->
+                  <div class="krow fnrow"><i class="w16 start">esc</i><i>F1</i><i>F2</i><i>F3</i><i>F4</i><i>F5</i><i>F6</i><i>F7</i><i>F8</i><i>F9</i><i>F10</i><i>F11</i><i>F12</i><i>&#9211;</i></div>
+                  <!-- Number row -->
+                  <div class="krow"><i data-top="~">`</i><i data-top="!">1</i><i data-top="@">2</i><i data-top="#">3</i><i data-top="$">4</i><i data-top="%">5</i><i data-top="^">6</i><i data-top="&amp;">7</i><i data-top="*">8</i><i data-top="(">9</i><i data-top=")">0</i><i data-top="_">-</i><i data-top="+">=</i><i class="w16 end">delete</i></div>
+                  <!-- Top letter row -->
+                  <div class="krow"><i class="w16 start">tab</i><i>Q</i><i>W</i><i>E</i><i>R</i><i>T</i><i>Y</i><i>U</i><i>I</i><i>O</i><i>P</i><i data-top="{">[</i><i data-top="}">]</i><i data-top="|">\</i></div>
+                  <!-- Middle letter row -->
+                  <div class="krow"><i class="w18 start">caps lock</i><i>A</i><i>S</i><i>D</i><i>F</i><i>G</i><i>H</i><i>J</i><i>K</i><i>L</i><i data-top=":">;</i><i data-top="&quot;">'</i><i class="w18 end">return</i></div>
+                  <!-- Bottom letter row -->
+                  <div class="krow"><i class="w24 start">shift</i><i>Z</i><i>X</i><i>C</i><i>V</i><i>B</i><i>N</i><i>M</i><i data-top="&lt;">,</i><i data-top="&gt;">.</i><i data-top="?">/</i><i class="w22 end">shift</i></div>
+                  <!-- Space bar row -->
+                  <div class="krow"><i class="start">fn</i><i>control</i><i>option</i><i class="w13">command</i><i class="w50"></i><i class="w13">command</i><i>option</i><i>&#9664;</i><i class="stack"><b>&#9650;</b><b>&#9660;</b></i><i>&#9654;</i></div>
+                </div>
+                <span class="speaker"></span>
+              </div>
+              <!-- Trackpad -->
+              <span class="trackpad"></span>
+            </div>
+            <!-- Screen -->
+            <div class="lid">
+              <div class="lid-chrome"></div>
+              <div class="screen">
+                <!-- Screen content: mini shop -->
+                <div class="screen-ui">
+                  <div class="ui-bar"><b>bluewire<span>.</span></b><i>Home</i><i>Shop</i><i>Flair</i><i>About</i><em>Cart 2</em></div>
+                  <p class="ui-title">Pick your gear.<br>Pick your look.</p>
+                  <!-- Product tiles -->
+                  <div class="ui-grid">
+                    <div class="ui-tile finish-minimal"><img src="images/products/haze-minimal-case.jpg" alt=""><span>Haze Case</span></div>
+                    <div class="ui-tile finish-bold"><img src="images/products/split-shift-case.jpg" alt=""><span>Split Shift</span></div>
+                    <div class="ui-tile finish-pastel"><img src="images/products/cloud-pop-case.jpg" alt=""><span>Cloud Pop</span></div>
+                    <div class="ui-tile finish-earthy"><img src="images/products/trailmix-case.jpg" alt=""><span>Trailmix</span></div>
+                    <div class="ui-tile finish-neon"><img src="images/products/afterglow-case.jpg" alt=""><span>Afterglow</span></div>
+                    <div class="ui-tile finish-bold"><img src="images/products/glowcord-braided-cable.jpg" alt=""><span>Glowcord</span></div>
+                    <div class="ui-tile finish-minimal"><img src="images/products/dash-30w-charger.jpg" alt=""><span>Dash 30W</span></div>
+                    <div class="ui-tile finish-neon"><img src="images/products/pulse-earbud-case-cover.jpg" alt=""><span>Pulse Cover</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+    <!-- Marquee band -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-group"><span>Function first.</span><i></i><span>Flair always.</span><i></i><span>Made for how you live.</span><i></i><span>Five finishes.</span><i></i><span>Function first.</span><i></i><span>Flair always.</span><i></i><span>Made for how you live.</span><i></i><span>Five finishes.</span><i></i></div>
+      <div class="marquee-group"><span>Function first.</span><i></i><span>Flair always.</span><i></i><span>Made for how you live.</span><i></i><span>Five finishes.</span><i></i><span>Function first.</span><i></i><span>Flair always.</span><i></i><span>Made for how you live.</span><i></i><span>Five finishes.</span><i></i></div>
+    </div>
+
+
+    <!-- Mission -->
+    <section class="section" aria-labelledby="mission-title">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-end">
+          <div class="col-lg-8">
+            <h2 class="visually-hidden" id="mission-title">Our mission</h2>
+            <p class="mission">Make everyday tech an extension of personal style, not just a utility.</p>
+          </div>
+          <div class="col-lg-4">
+            <p class="mb-0 fs-5 text-secondary">Your phone is the first thing you pick up and the last thing you put down. Your headphones are on your head more than most hats. They are part of your outfit, so we design them that way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Numbers -->
+    <section class="stats" aria-label="Bluewire in numbers">
+      <div class="container">
+        <div class="row row-cols-2 row-cols-lg-4 g-0">
+          <div class="col stat"><p class="stat-number"><span class="count" data-to="25">25</span></p><p class="stat-label">Products</p></div>
+          <div class="col stat"><p class="stat-number"><span class="count" data-to="5">5</span></p><p class="stat-label">Finishes per line</p></div>
+          <div class="col stat"><p class="stat-number"><span class="count" data-to="10">10</span><span class="stat-unit">ft</span></p><p class="stat-label">Drop-tested</p></div>
+          <div class="col stat"><p class="stat-number"><span class="count" data-to="4.9" data-decimals="1">4.9</span><span class="stat-unit">/5</span></p><p class="stat-label">Customer rating</p></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- What we stand for -->
+    <section class="section pb-0 bg-haze" aria-labelledby="values-title">
+      <div class="container">
+        <div class="row g-3 align-items-end section-head">
+          <div class="col-lg-7"><h2 class="section-title" id="values-title">What we stand for.</h2></div>
+          <div class="col-lg-5"><p class="section-text">Three ideas guide every product we make.</p></div>
+        </div>
+      </div>
+      <div class="strips value-strips">
+        <!-- Value: Function first -->
+        <article class="strip finish-bold">
+          <i class="bi bi-shield-check" aria-hidden="true"></i>
+          <div>
+            <h3>Function first</h3>
+            <p>Every case is drop-tested and every charger is built to be fast. If it doesn’t work, it doesn’t ship.</p>
+          </div>
+        </article>
+        <!-- Value: Flair always -->
+        <article class="strip finish-neon">
+          <i class="bi bi-stars" aria-hidden="true"></i>
+          <div>
+            <h3>Flair always</h3>
+            <p>Five finishes in every category (Minimal, Bold, Neon, Pastel and Earthy), so you can match your gear to how you dress.</p>
+          </div>
+        </article>
+        <!-- Value: Made for how you live -->
+        <article class="strip finish-pastel">
+          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+          <div>
+            <h3>Made for how you live</h3>
+            <p>We design for people who carry their tech everywhere: on the train, at a desk, in a bag and in the dark.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Meet the range -->
+    <section class="section range" aria-labelledby="range-title">
+      <div class="container">
+        <div class="row g-3 align-items-end section-head">
+          <div class="col-lg-7"><h2 class="section-title" id="range-title">Meet the range.</h2></div>
+          <div class="col-lg-5"><p class="section-text">Phone cases, headphone gear, laptop covers, screen protectors and chargers, all in five finishes.</p></div>
+        </div>
+      </div>
+      <!-- Photo strip -->
+      <div class="range-band">
+        <div class="range-group">
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/haze-minimal-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Haze Minimal Case</span><span class="range-tag finish-minimal">minimal</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/split-shift-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Split Shift Case</span><span class="range-tag finish-bold">bold</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/pulse-earbud-case-cover.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Pulse Earbud Case Cover</span><span class="range-tag finish-neon">neon</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/trailmix-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Trailmix Case</span><span class="range-tag finish-earthy">earthy</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/cloud-pop-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Cloud Pop Case</span><span class="range-tag finish-pastel">pastel</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/glowcord-braided-cable.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Glowcord Braided Cable</span><span class="range-tag finish-neon">neon</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/dash-30w-charger.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Dash 30W Charger</span><span class="range-tag finish-bold">bold</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/swap-ear-pads.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Swap Ear Pads</span><span class="range-tag finish-bold">bold</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/afterglow-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Afterglow Case</span><span class="range-tag finish-neon">neon</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop">
+            <img src="images/products/slate-slim-sleeve.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Slate Slim Sleeve</span><span class="range-tag finish-minimal">minimal</span></span>
+          </a>
+        </div>
+        <div class="range-group" aria-hidden="true">
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/haze-minimal-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Haze Minimal Case</span><span class="range-tag finish-minimal">minimal</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/split-shift-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Split Shift Case</span><span class="range-tag finish-bold">bold</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/pulse-earbud-case-cover.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Pulse Earbud Case Cover</span><span class="range-tag finish-neon">neon</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/trailmix-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Trailmix Case</span><span class="range-tag finish-earthy">earthy</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/cloud-pop-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Cloud Pop Case</span><span class="range-tag finish-pastel">pastel</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/glowcord-braided-cable.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Glowcord Braided Cable</span><span class="range-tag finish-neon">neon</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/dash-30w-charger.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Dash 30W Charger</span><span class="range-tag finish-bold">bold</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/swap-ear-pads.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Swap Ear Pads</span><span class="range-tag finish-bold">bold</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/afterglow-case.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Afterglow Case</span><span class="range-tag finish-neon">neon</span></span>
+          </a>
+          <a class="range-card" href="index.html" data-section="shop" tabindex="-1">
+            <img src="images/products/slate-slim-sleeve.jpg" alt="" loading="lazy">
+            <span class="range-body"><span class="range-name">Slate Slim Sleeve</span><span class="range-tag finish-minimal">minimal</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- How we compare -->
+    <section class="section bg-haze">
+      <div class="container">
+        <div class="row g-3 align-items-end section-head">
+          <div class="col-lg-7"><h2 class="section-title">Style, protection and price, all at once.</h2></div>
+          <div class="col-lg-5"><p class="section-text">You already know the big names. Here’s where we fit in.</p></div>
+        </div>
+
+        <!-- Comparison table -->
+        <div class="table-responsive">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th scope="col"><span class="visually-hidden">Feature</span></th>
+                <th scope="col" class="us">Bluewire</th>
+                <th scope="col">Style-first brands</th>
+                <th scope="col">Rugged-first brands</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Drop protection</th><td class="us">6–10 ft</td><td>Light-duty on many cases</td><td>Heavy-duty</td></tr>
+              <tr><th scope="row">Expressive designs</th><td class="us">5 finishes per line</td><td>Huge range of prints</td><td>Few colors</td></tr>
+              <tr><th scope="row">Everyday price</th><td class="us">Cases from $39</td><td>Premium pricing</td><td>Mid-range</td></tr>
+              <tr><th scope="row">Shape</th><td class="us">Slim and light</td><td>Slim</td><td>Bulky</td></tr>
+              <tr><th scope="row">Matching range</th><td class="us">Five categories</td><td>Mostly cases</td><td>Mostly cases</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Call to action -->
+    <section class="cta">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <h2>Find the finish that fits you.</h2>
+            <p>25 products. 5 finishes. Free shipping over $50.</p>
+          </div>
+          <div class="col-lg-5 d-flex flex-wrap gap-3 justify-content-lg-end">
+            <a class="btn btn-hard btn-lg shimmer" href="index.html" data-section="flair">Find your flair</a>
+            <a class="btn btn-hard btn-lg" href="index.html" data-section="shop">Shop the collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cart panel -->
+  <div class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="cartTitle">Your cart</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close the cart"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <p id="cartEmpty">Your cart is empty. <a href="index.html" data-section="shop">Browse the collection</a> and add something you like.</p>
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-foot" id="cartFoot" hidden>
+        <div class="ship-meter" aria-hidden="true"><span id="shipMeter"></span></div>
+        <p class="small mb-0" id="shipMessage"></p>
+        <p class="cart-total"><span>Subtotal</span> <output id="cartTotal">$0</output></p>
+        <button type="button" class="btn btn-hard is-ink w-100" id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Added-to-cart message -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="addToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex align-items-center">
+        <div class="toast-body">
+          <strong id="toastName"></strong> was added to your cart.
+          <button type="button" class="link-button ms-1" data-bs-toggle="offcanvas" data-bs-target="#cartPanel">View cart</button>
+        </div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout pop-up -->
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="orderTitle">Order placed!</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="fw-bold mb-1" id="orderSummary"></p>
+          <p class="mb-0">Thanks for shopping with Bluewire. This is a demo store, so no payment was taken and nothing will ship.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-hard is-ink" data-bs-dismiss="modal">Keep browsing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Newsletter pop-up -->
+  <div class="modal fade" id="newsletterModal" tabindex="-1" aria-labelledby="newsletterTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="newsletterTitle">You’re in!</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Here is your code for 15% off your first order:</p>
+          <p class="code-box mb-0">FLAIR15</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-hard is-ink" data-bs-dismiss="modal">Got it</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer pattern-stripes">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <p class="mb-0 fs-5 text-white">Function, with flair.</p>
+          <p class="mb-0">Everyday tech accessories that look like you.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-title">Shop</h2>
+          <ul class="footer-links">
+            <li><a href="index.html" data-section="phone-cases">Phone cases</a></li>
+            <li><a href="index.html" data-section="headphone-accessories">Headphone accessories</a></li>
+            <li><a href="index.html" data-section="laptop-covers">Laptop covers</a></li>
+            <li><a href="index.html" data-section="screen-protectors">Screen protectors</a></li>
+            <li><a href="index.html" data-section="chargers">Chargers</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="footer-title">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="index.html" data-section="flair">Find your flair</a></li>
+            <li><a href="index.html" data-section="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <h2 class="footer-title">Contact</h2>
+          <ul class="footer-links">
+            <li>hello@bluewire.example</li>
+            <li>Mon–Fri, 9am–6pm ET</li>
+            <li>@bluewiretech</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-small mt-5 mb-0">&copy; 2026 Bluewire Tech. All rights reserved.</p>
+      <!-- Footer wordmark -->
+      <p class="wordmark" aria-hidden="true">bluewire.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
